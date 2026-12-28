@@ -22,6 +22,12 @@ It is the **first-of-its-kind tool** to:
 
 ---
 
+## Web App
+
+Access the [RECLAIM web app](https://reclaim.saswe.net).
+
+---
+
 ## Installation
 
 Install the package via pip:

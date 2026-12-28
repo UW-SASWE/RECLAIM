@@ -14,6 +14,11 @@ It integrates observed records with multi-decadal Earth observations from satell
 .. note::
    RECLAIM is designed as a screening tool — not a replacement for detailed field surveys, but a way to guide **where and when to act first**.
 
+Web App
+-------
+
+Access the `RECLAIM web app <https://reclaim.saswe.net>`_.
+
 Citation
 --------
 
